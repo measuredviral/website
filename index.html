@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measured Viral: free tools that measure viral videos</title>
+<meta name="description" content="Paste a YouTube link and get the numbers behind it: hook, cuts, pace, outliers and most replayed moments. Free and open source.">
+<meta property="og:title" content="Don’t guess why it went viral. Measure it.">
+<meta property="og:description" content="Free, open-source kit that measures YouTube videos and channels.">
+<meta property="og:image" content="https://measuredviral.vercel.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFD21F">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="y">
+  <nav class="in" aria-label="Main">
+    <a class="logo" href="#top"><img src="mark.svg" alt="" width="36" height="36">Measured Viral</a>
+    <a href="#kit">The kit</a><a href="#method">Method</a>
+    <a href="https://www.youtube.com/@MeasuredViral">YouTube</a><a href="https://github.com/measuredviral/viral-formula-kit">GitHub</a>
+  </nav>
+</header>
+<main id="main">
+<section class="y hero" id="top">
+  <div class="in">
+    <h1>Don’t guess why it went viral. Measure it.</h1>
+    <p class="lead">Paste a YouTube link. Get its hook, cuts, pace and most replayed moments, then a blank version of its structure for your own story.</p>
+    <p class="cta"><a class="btn" href="https://github.com/measuredviral/viral-formula-kit">Get the free kit</a><a class="btn alt" href="https://www.youtube.com/@MeasuredViral">Subscribe on YouTube</a></p>
+  </div>
+  <figure>
+    <div class="tape" id="tape-a"></div>
+    <div class="tape" id="tape-b"></div>
+    <figcaption class="in">The first 60 seconds of two animated films. Every block is one shot, at its real length. Measured with the kit on December 31, 2026.</figcaption>
+  </figure>
+</section>
+
+<section class="w" id="kit">
+  <div class="in">
+    <h2>Three questions the kit answers</h2>
+    <div class="cards">
+      <article><h3>Why did this video work?</h3><p>Compares its views with the channel’s own median. Reads the hook, speaking speed and every cut, and quotes what was said at the most replayed moments.</p><pre><code>./formula video "link"</code></pre></article>
+      <article><h3>What does this channel repeat?</h3><p>Puts its best and weakest videos side by side. A habit both groups share is not the secret. Also finds the point where views jumped.</p><pre><code>./formula channel @handle</code></pre></article>
+      <article><h3>Where can a small channel win?</h3><p>Ranks search results by how far each video beat its own channel, so big audiences don’t hide good ideas.</p><pre><code>./formula niche "your topic"</code></pre></article>
+    </div>
+  </div>
+</section>
+
+<section class="k" id="install">
+  <div class="in two">
+    <div>
+      <h2>Install it once</h2>
+      <p>You need Python 3.10 or newer and ffmpeg, on macOS or Linux. On Windows, use WSL.</p>
+      <p>Then open the folder in Claude Code and write: “Analyse this video”, with a link. No Claude? The commands still give you the full report.</p>
+    </div>
+    <div class="code"><button id="copy" type="button">Copy</button><pre><code id="cmd">git clone https://github.com/measuredviral/viral-formula-kit.git
+cd viral-formula-kit
+./setup.sh</code></pre></div>
+  </div>
+</section>
+
+<section class="w" id="method">
+  <div class="in">
+    <h2>How each video on the channel is made</h2>
+    <ol>
+      <li><h3>Measure</h3><p>Pick a channel that is taking off and run the kit on it.</p></li>
+      <li><h3>Find the pattern</h3><p>Keep what repeats in winners. Label everything else a guess.</p></li>
+      <li><h3>Rebuild</h3><p>Use the structure with our own characters and story. Never theirs.</p></li>
+      <li><h3>Report back</h3><p>Upload it and show the real numbers, including the bad ones.</p></li>
+    </ol>
+    <p class="note"><strong>What nobody outside can see:</strong> click-through rate, retention, traffic sources and income. The kit never pretends to know them.</p>
+  </div>
+</section>
+
+<section class="y" id="updates" hidden>
+  <div class="in two">
+    <div><h2>Get the next breakdown</h2><p>One email when a new video and kit come out. Nothing else.</p></div>
+    <form id="form" novalidate>
+      <label for="email">Email address</label>
+      <div class="row"><input id="email" name="email" type="email" autocomplete="email" required maxlength="254"><button class="btn" id="send">Sign me up</button></div>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p id="msg" role="status"></p>
+      <p class="small">We store only your address and the sign-up date. <a href="privacy.html">Privacy</a></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="k"><div class="in">
+  <p>Measured Viral. Not affiliated with YouTube, Google or Anthropic.</p>
+  <p><a href="https://www.youtube.com/@MeasuredViral">YouTube</a><a href="https://github.com/measuredviral">GitHub</a><a href="privacy.html">Privacy</a></p>
+</div></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
